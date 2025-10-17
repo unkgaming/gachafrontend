@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Optional - extra helpers */
+.text-glow {
+  text-shadow: 0 0 8px rgba(255, 206, 77, 0.6);
+}
+
+.bg-fade {
+  background: radial-gradient(circle at center, rgba(255, 200, 80, 0.2) 0%, transparent 70%);
+}
+
+.border-gold {
+  border: 1px solid rgba(255, 206, 77, 0.5);
+}
+
+.shadow-gold {
+  box-shadow: 0 0 30px rgba(255, 200, 0, 0.3);
+}
